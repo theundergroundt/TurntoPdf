@@ -27,8 +27,8 @@ Google Chrome 브라우저: 최신 버전의 크롬 브라우저가 필요합니
 
     pip install -r requirements.txt
 
-### 크롬 버전 확인("chrome://settings/help") : 현재 139.0.7258.154(139만 맞으면 무시하고 넘어가기)
-만약에 140이면 "https://googlechromelabs.github.io/chrome-for-testing/" 여기서 chromedriver win64 다운받아서 압축 풀고 exe파일만 이 폴더 안으로 넣기, 원래 있던 exe파일은 삭제하기 
+### 크롬 버전 확인("chrome://settings/help") 
+만약에 140이면 "https://googlechromelabs.github.io/chrome-for-testing/" 여기서 chromedriver win64 다운받아서 압축 풀고 exe파일만 이 폴더 안으로 넣기 
 
 3단계: 스크립트 설정
 
@@ -67,11 +67,10 @@ Google Chrome 브라우저: 최신 버전의 크롬 브라우저가 필요합니
 6. pdf 및 폴더 이름 설정(17번째줄)
 7. 저장
 8. 터미널혹은 cmd 에서 파이썬 실행
-9. 한번 다 설정하고나서는 url, pdf이름만 계속 넣으면 ㄱㄴ 
+9. 한번 다 설정하고나서는 url, pdf이름만 계속 넣으면 가능
 
 추가 조정가능 사항
-(내가 성격이 급하다 ㄱㄱ)
 1. 파이썬 실행 후 로그인 및 준비 시간 (현재 20초_33번째줄 수정 가능)
 2. 교재 로딩 시간(현재 3초_40번째줄 조정 가능)
-3. 본 교재 말고 다른 웹사이트 교재 하고 싶으면 페이지 selector랑 버튼 찾아서 넣으면 ㄱㄴ 
+3. 본 교재 말고 다른 웹사이트 교재 하고 싶으면 페이지 selector랑 버튼 찾아서 넣으면 가능능
 ```
