@@ -10,11 +10,11 @@ from selenium.common.exceptions import TimeoutException, NoSuchElementException
 
 # ##### 여기를 수정하세요 (1/3): 기본 정보 설정 #####
 # 1. 최종적으로 접속할 교재의 URL
-TEXTBOOK_URL = "https://edu.ssafy.com/data/upload_files/crossUpload/openLrn/ebook/unzip/A2025090417523416100/index.html"
+TEXTBOOK_URL = "교재주소"
 # 2. 로그인 페이지 URL
-LOGIN_URL = "https://edu.ssafy.com/"
+LOGIN_URL = "로그인주소"
 # 3. 이미지를 저장할 폴더 이름
-IMAGE_FOLDER = "servlet0917"
+IMAGE_FOLDER = "pdf이름"
 # 4. (선택사항) 자동 감지 실패 시 사용할 기본 페이지 수
 FALLBACK_TOTAL_PAGES = 50 
 
